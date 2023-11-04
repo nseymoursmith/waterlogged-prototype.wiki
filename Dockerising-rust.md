@@ -1,3 +1,7 @@
+
+KN 04/11/23 see [here](https://github.com/nseymoursmith/waterlogged-prototype/tree/main/dockerised-rust-api) - my take on the below, with examples / README
+---
+
 My first attempt to dockerize rust went thusly:
 
 ```dockerfile
