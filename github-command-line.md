@@ -32,9 +32,9 @@ there's community versions elsewhere - eg `sudo pacman -S github-cli`
   - `--body` -> body text for the PR
   - `--assignee username_here`
   - `--reviewer username_here`
-- `gh pr review n -> review pull request (where n is PR reference)
+- `gh pr review n` -> review pull request (where n is PR reference)
   - will walk you through the review
-- `git pr merge n -> where n is the PR reference - options:
+- `git pr merge n` -> where n is the PR reference - options:
   - `--delete-branch` -> delete (local & remote) branch after merge
   - `--squash` -> squash commits on branch into one commit
   - `--body` -> body text for merge commit

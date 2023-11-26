@@ -82,4 +82,9 @@ From root of project:
 (That is, pass the test file to the bats runtime - an alias is easy as well, eg
 `alias bats="~/waterlogged-prototype/test/bats/bin/bats")
 
+# BATS special variables
+
+BATS includes a few special, perhaps magical, variables - such as
+`$BATS\_TEST\_FILENAME`. These are explained [https://bats-core.readthedocs.io/en/stable/writing-tests.html#special-variables](here)
+
 
