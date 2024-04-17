@@ -1,3 +1,7 @@
+
+# NOTE: not going to use this API in the end
+This api only provides non-aggregated data and it looks like it would be hard work to do our own aggregations when open-meteo.com already does this and provides a free non-commercial API. See documentation of that API for details
+
 # Using the openweather.co.uk API
 
 API call:
