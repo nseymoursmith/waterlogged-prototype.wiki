@@ -88,3 +88,13 @@ This gives the following response:
 ```
 
 This gives 7 days forecast and 7 days observations. The values of precipitation and evapotranspiration are continuous across this time range, starting from the date furthest back. We can modify the `longitude` and `latitude` of the call for different users.
+
+# Calculations
+
+The most basic output we can get from this should be as follows:
+
+Calculate `precipitation_sum - et0_fao_evapotranspiration` for all the historical observations (in above call that's the first 7 entries), and sum them to get `current_water_level`. This can be displayed to the user.
+
+Calculate `precipitation_sum - et0_fao_evapotranspiration` for all forecasts (in above call that's the last 7 entries), and sum them to get `predicted_water_level_input`. This can also be displayed to the user.
+
+Calculate `current_water_level + predicted_water_level_input` to give `predicted_water_level_change`. This can be displayed to the user. If the the value of `predicted_water_level_change` is /negative/, then we can highlight the fact and recommend that the water deficit be made up by `x` watering cans per square meter (for example).
